@@ -1,78 +1,107 @@
+
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090909">
-<title>PEYMAN DESIGN | PEYMAN MONKEY KING NFT</title>
+<title>PEYMAN DESIGN | MONKEY KING</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#090909;color:#f5f0e5;font-family:Arial,sans-serif;line-height:1.7}
-header{padding:24px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #29231a}
-.logo{font-size:23px;font-weight:bold;letter-spacing:3px;color:#d9ad54}
-nav a{color:#ddd;text-decoration:none;margin-left:20px;font-size:14px}
-.hero{text-align:center;padding:95px 20px 75px;background:radial-gradient(ellipse at center,#352817 0%,#090909 68%)}
-.hero small{color:#d9ad54;letter-spacing:5px}
-h1{font-size:clamp(35px,8vw,68px);line-height:1.2;margin:20px 0;color:#e8c477}
-.hero p{max-width:650px;margin:15px auto;color:#c5bcae}
-.btn{display:inline-block;margin:15px 7px;padding:13px 25px;border:1px solid #d9ad54;color:#f2d18a;text-decoration:none;border-radius:4px}
-.btn.gold{background:#c99b45;color:#111;font-weight:bold}
-section{padding:65px 8%;text-align:center}
-h2{font-size:30px;color:#e5bd70;margin-bottom:20px}
-.about{max-width:760px;margin:auto;color:#c9c1b5}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:35px}
-.card{background:#15130f;border:1px solid #40331e;border-radius:10px;padding:25px}
-.card h3{color:#e5bd70;margin-bottom:10px}
-.card p{color:#bcb3a5;font-size:14px}
-footer{padding:30px;text-align:center;border-top:1px solid #302719;color:#9e9587;font-size:13px}
-@media(max-width:600px){header{flex-direction:column;gap:12px}nav a{margin:0 8px}.hero{padding-top:65px}}
+*{box-sizing:border-box}
+body{margin:0;background:#090909;color:#fff;font-family:Arial,sans-serif}
+header{text-align:center;padding:55px 15px 35px;background:linear-gradient(135deg,#17130a,#080808)}
+.logo{color:#d9ad45;letter-spacing:5px;font-size:14px}
+h1{font-size:clamp(34px,7vw,65px);color:#e8bd58;margin:22px 0 10px}
+.subtitle{color:#bbb;letter-spacing:3px}
+section{max-width:1100px;margin:auto;padding:35px 18px}
+h2{text-align:center;color:#e8bd58;letter-spacing:3px;margin-bottom:30px}
+.intro{text-align:center;color:#bbb;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:#151515;border:1px solid #55421d;border-radius:14px;overflow:hidden;text-align:center;padding-bottom:22px}
+.art{height:250px;background:linear-gradient(145deg,#282015,#090909);display:flex;align-items:center;justify-content:center;color:#d9ad45;font-size:15px}
+.art img{width:100%;height:100%;object-fit:cover}
+.card h3{color:#e8bd58;margin:20px 8px 8px}
+.card p{color:#aaa;font-size:13px}
+.btn{display:inline-block;margin-top:12px;padding:12px 22px;background:#d9ad45;color:#111;text-decoration:none;border-radius:6px;font-weight:bold}
+.btn:hover{background:#fff}
+footer{text-align:center;padding:30px;color:#888;border-top:1px solid #302719}
+footer a{color:#e8bd58;text-decoration:none}
 </style>
 </head>
 <body>
+
 <header>
 <div class="logo">PEYMAN DESIGN</div>
-<nav>
-<a href="#about">About</a>
-<a href="#collection">Collection</a>
-<a href="#rarible">Buy NFT</a>
-</nav>
+<h1>PEYMAN MONKEY KING</h1>
+<div class="subtitle">THE NFT COLLECTION · PMK</div>
 </header>
 
-<main>
-<div class="hero">
-<small>THE WORLD OF DIGITAL COLLECTIBLES</small>
-<h1>PEYMAN MONKEY KING</h1>
-<p>A unique NFT universe inspired by legendary monkey kings, warriors, royalty and imagination.</p>
-<a class="btn gold" href="https://og.rarible.com/peymanmonkeyking" target="_blank">EXPLORE COLLECTION</a>
-<a class="btn" href="#about">DISCOVER PMK</a>
-</div>
-
-<section id="about">
-<h2>About The Collection</h2>
-<p class="about">PEYMAN MONKEY KING (PMK) is a creative NFT collection featuring distinctive monkey characters, powerful kings, mysterious warriors and imaginative digital art. Every artwork brings its own character and story into the digital world.</p>
+<section>
+<h2>WELCOME TO THE KINGDOM</h2>
+<p class="intro">
+Discover the world of PEYMAN MONKEY KING.
+A unique collection of digital monkey art, warriors and legendary characters.
+</p>
 </section>
 
-<section id="collection">
+<section>
 <h2>THE COLLECTION</h2>
-<p class="about">Discover the characters and artworks of PEYMAN MONKEY KING on Rarible.</p>
-<div class="cards">
-<div class="card"><h3>MONKEY KING</h3><p>The legendary ruler of the PMK universe.</p></div>
-<div class="card"><h3>GOLDEN WARRIOR</h3><p>A symbol of strength, ambition and honor.</p></div>
-<div class="card"><h3>SHADOW KNIGHT</h3><p>A mysterious warrior from a distant kingdom.</p></div>
-</div>
+<div class="grid" id="collection"></div>
 </section>
 
-<section id="rarible">
-<h2>OWN A PIECE OF PMK</h2>
-<p class="about">Visit our official Rarible collection to explore available NFTs and discover the artworks.</p>
-<a class="btn gold" href="https://og.rarible.com/peymanmonkeyking" target="_blank">VIEW & BUY ON RARIBLE</a>
+<section style="text-align:center">
+<h2>EXPLORE THE COLLECTION</h2>
+<p class="intro">Discover all artworks on Rarible.</p>
+<a class="btn" href="https://og.rarible.com/peymanmonkeyking" target="_blank">VISIT RARIBLE COLLECTION</a>
 </section>
-</main>
 
 <footer>
-<p>PEYMAN DESIGN</p>
-<p>PEYMAN MONKEY KING NFT COLLECTION</p>
-<p>© 2026 All Rights Reserved</p>
+PEYMAN DESIGN © 2026 · <a href="https://og.rarible.com/peymanmonkeyking">PEYMAN MONKEY KING</a>
 </footer>
+
+<script>
+const contract = "0xc9154424b823b10579895ccbe442d41b9abd96ed";
+
+const nfts = [
+["MONKEY KING","18803019503525837138311241698978771988493213297229802558134522428375645028355"],
+["GOLDEN WARRIOR","18803019503525837138311241698978771988493213297229802558134522428375645028356"],
+["SHADOW KNIGHT","18803019503525837138311241698978771988493213297229802558134522428375645028357"],
+["LEGENDARY MONKEY","18803019503525837138311241698978771988493213297229802558134522428375645028354"]
+];
+
+const area = document.getElementById("collection");
+
+nfts.forEach((nft,index)=>{
+ const link = `https://og.rarible.com/token/${contract}:${nft[1]}`;
+ const card = document.createElement("article");
+ card.className = "card";
+ card.innerHTML = `
+   <div class="art" id="art${index}">Loading NFT artwork...</div>
+   <h3>${nft[0]}</h3>
+   <p>PEYMAN MONKEY KING · PMK</p>
+   <a class="btn" href="${link}" target="_blank">VIEW & BUY</a>
+ `;
+ area.appendChild(card);
+
+ fetch(`https://api.rarible.org/v0.1/items/ETHEREUM:${contract}:${nft[1]}`)
+ .then(r=>r.json())
+ .then(data=>{
+   const content = data.meta?.content || [];
+   const image = content.find(x=>x.mimeType?.startsWith("image/"))?.url
+              || content.find(x=>x.representation==="PREVIEW")?.url;
+   if(image){
+     document.getElementById(`art${index}`).innerHTML =
+       `<img src="${image}" alt="${nft[0]}">`;
+   }else{
+     document.getElementById(`art${index}`).textContent = nft[0];
+   }
+ })
+ .catch(()=>{
+   document.getElementById(`art${index}`).textContent = nft[0];
+ });
+});
+</script>
+
 </body>
 </html>
